@@ -1,0 +1,12 @@
+Medical Image Metadata Summary
+===================================
+
+Total images: 6
+Average patient age: 40.0
+Images with reports: 4
+Images without reports: 2
+
+Modality Counts:
+XRAY: 4
+ULTRASOUND: 1
+CT: 1
