@@ -1,0 +1,7 @@
+image_id,facility,modality,body_part,patient_age,has_report
+IMG001,Scottish Livingstone Hospital,XRAY,CHEST,45,Yes
+IMG002,Scottish Livingstone Hospital,XRAY,ARM,12,No
+IMG003,Boswelakoko Clinic,ULTRASOUND,ABDOMEN,34,Yes
+IMG004,Boswelakoko Clinic,XRAY,CHEST,67,Yes
+IMG005,Scottish Livingstone Hospital,CT,HEAD,53,No
+IMG006,Boswelakoko Clinic,XRAY,LEG,29,Yes
